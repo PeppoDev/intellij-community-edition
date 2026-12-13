@@ -104,7 +104,7 @@ install -m 0644 -p %{SOURCE103} %{buildroot}%{_metainfodir}/%{name}.metainfo.xml
 
 # Installing launcher...
 install -d %{buildroot}%{_bindir}
-ln -s %{_javadir}/%{name}/bin/idea.sh %{buildroot}%{_bindir}/%{command_name}
+ln -s %{_javadir}/%{name}/bin/idea %{buildroot}%{_bindir}/%{command_name}
 
 # Installing desktop file...
 install -d %{buildroot}%{_datadir}/applications
